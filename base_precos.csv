@@ -1,0 +1,102 @@
+ID;MARCA;COR;ESPESSURA;PRECO_CHAPA;PRECO_FITA;PRECO_TOTAL
+BRN-TER-MI;Berneck;Terrazza;15;230;110;400
+BRN-AMA-TA;Berneck;Amantea;15;480;110;650
+BRN-ARG-RU;Berneck;Argento;15;480;110;650
+BRN-AZU-TX;Berneck;Azul;15;340;70;470
+BRN-AZU-VE;Berneck;Azul;15;460;70;590
+BRN-BAR-TA;Berneck;Barrique;15;480;70;610
+BRN-BEG-TX;Berneck;Bege;15;480;70;610
+BRN-BRA-VE;Berneck;Branco;15;340;70;470
+BRN-BRA-DE;Berneck;Branco;15;340;70;470
+BRN-CAR-DE;Berneck;Carvalho Treviso;15;460;70;590
+BRN-CAC-GR;Berneck;Cacau;15;480;70;610
+BRN-CAS-TA;Berneck;Castaine;15;480;70;610
+BRN-CHI-VE;Berneck;Chiaro;15;460;70;590
+BRN-CHU-MI;Berneck;Chumbo;15;480;70;610
+BRN-CIN-GR;Berneck;Cinamomo;15;480;70;610
+BRN-CIN-TX;Berneck;Cinza Argila;15;460;70;590
+BRN-CIN-TX;Berneck;Cinza Cobalto;15;340;70;470
+BRN-CIN-VE;Berneck;Cinza Cobalto;15;460;70;590
+BRN-CIN-TX;Berneck;Cinza Cristal;15;340;70;470
+BRN-FAI-GR;Berneck;Faia;15;545;70;675
+BRN-FRA-PO;Berneck;Frassino Almendra;15;460;70;590
+BRN-GAL-GR;Berneck;Galiano;15;240;70;370
+BRN-GEN-TA;Berneck;Gengibre;15;480;70;610
+BRN-GRI-GR;Berneck;Griseo;15;480;70;610
+BRN-ITA-PO;Berneck;Italian Noce;15;460;70;590
+BRN-LIN-VE;Berneck;Linen Grigio;15;460;70;590
+BRN-LOU-GR;Berneck;Louro Freijó;15;480;70;610
+BRN-LOU-GR;Berneck;Louro Preto;15;480;70;610
+BRN-MET-TX;Berneck;Metallic Suede;15;480;70;610
+BRN-MIL-MI;Berneck;Millennial;15;480;70;610
+BRN-MOS-MI;Berneck;Mostrato;15;240;70;370
+BRN-NER-RU;Berneck;Nero;15;480;70;610
+BRN-NOG-DE;Berneck;Nogal Málaga;15;460;70;590
+BRN-NOG-PO;Berneck;Nogal Sevilha;15;460;70;590
+BRN-NUD-VE;Berneck;Nude;15;460;70;590
+BRN-PER-TA;Berneck;Peroba;15;480;70;610
+BRN-PRE-TX;Berneck;Preto;15;480;70;610
+BRN-PRO-TA;Berneck;Provence;15;480;70;610
+BRN-RUG-TX;Berneck;Ruggine;15;480;70;610
+BRN-SKY-VE;Berneck;Sky;15;240;70;370
+BRN-SOL-GR;Berneck;Solanum;15;480;70;610
+BRN-VER-MI;Berneck;Verti;15;460;70;590
+BRN-VOL-MI;Berneck;Volakas;15;460;70;590
+BRN-ROB-GR;Berneck;Roble Catedral;15;480;70;610
+BRN-LAN-VE;Berneck;Lana;15;240;70;370
+BRN-BAS-RU;Berneck;Basalto;15;480;70;610
+BRN-ÓPE-MI;Berneck;Ópera;15;460;70;590
+BRN-CAR-MI;Berneck;Carvalho Japandi;15;460;70;590
+BRN-CER-MI;Berneck;Ceramik;15;460;70;590
+BRN-BRA-MI;Berneck;Branco;15;340;70;470
+BRN-TAU-MI;Berneck;Taupe;15;460;70;590
+BRN-BAR-MI;Berneck;Baru;15;460;70;590
+BRN-CRÔ-VE;Berneck;Crômio (Linha Smart);15;420;70;550
+BRN-DES-VE;Berneck;Desert (Linha Smart);15;420;70;550
+BRN-PEC-VE;Berneck;Pecan (Linha Smart);15;420;70;550
+BRN-GEL-VE;Berneck;Gelo (Linha Smart);15;420;70;550
+BRN-GOL-AL;Berneck;Gold (Coleção Horizontes);15;480;70;610
+BRN-DUS-AL;Berneck;Dust (Coleção Horizontes);15;480;70;610
+BRN-PLO-AL;Berneck;Plomo (Coleção Horizontes);15;480;70;610
+BRN-LAT-MI;Berneck;Latte (Coleção Horizontes);15;460;70;590
+BRN-PAR-GR;Berneck;Parquet (Coleção Horizontes);15;240;70;370
+BRN-TAB-MI;Berneck;Tabasco (Coleção Horizontes);15;460;70;590
+BRN-VEN-GR;Berneck;Veneer (Coleção Horizontes);15;480;70;610
+BRN-TAN-MI;Berneck;Tangará (Coleção Horizontes);15;460;70;590
+BRN-FAL-VE;Berneck;Falésia (Coleção Horizontes);15;460;70;590
+BRN-BRA-TX;Berneck;Branco;15;260;70;390
+GRP-PRE-CL;Greenplac;Preto;15;370;70;500
+GRP-CIN-CL;Greenplac;Cinza Cristal;15;350;70;480
+GRP-LAG-LI;Greenplac;Lago;15;390;70;520
+GRP-GIA-LI;Greenplac;Giardino;15;390;70;520
+GRP-ARI-LI;Greenplac;Ária;15;390;70;520
+GRP-GRE-LI;Greenplac;Greige;15;390;70;520
+GRP-CAR-ES;Greenplac;Carvalho Avenna;15;430;70;560
+GRP-FRE-ES;Greenplac;Freijó Nacional;15;480;70;610
+GRP-NOG-ES;Greenplac;Nogueira Romani;15;480;70;610
+GRP-GAR-ES;Greenplac;Garanza;15;430;70;560
+GRP-PAL-ES;Greenplac;Pale;15;430;70;560
+GRP-ARA-ES;Greenplac;Araton;15;430;70;560
+GRP-CAR-ES;Greenplac;Carmel;15;430;70;560
+GRP-AVE-ES;Greenplac;Avellano;15;430;70;560
+GRP-RAV-ES;Greenplac;Raven;15;430;70;560
+GRP-JAD-NA;Greenplac;Jade;15;450;70;580
+GRP-VIL-NA;Greenplac;Villandry;15;450;70;580
+GRP-JEQ-NA;Greenplac;Jequitibá Silvestre;15;450;70;580
+GRP-CAC-NA;Greenplac;Carvalho Catedral;15;450;70;580
+GRP-IPE-NA;Greenplac;Ipê Guarani;15;450;70;580
+GRP-BAM-NA;Greenplac;Bamboo Reserva;15;450;70;580
+GRP-VRD-NA;Greenplac;Veredas;15;450;70;580
+GRP-FRA-NA;Greenplac;Freijó Amazonas;15;450;70;580
+GUA-NGR-MA;Guararapes;Nogueira Rubi ;15;510;70;640
+GUA-NGA-MA;Guararapes;Nogueira Âmbar ;15;510;70;640
+GUA-SAL-DU;Guararapes;Salerno ;15;510;70;640
+GUA-FRM-SY;Guararapes;Fresno Madeira ;15;510;70;640
+GUA-FRA-SY;Guararapes;Fresno Aveiro ;15;510;70;640
+GUA-FRC-SY;Guararapes;Fresno Coimbra ;15;510;70;640
+GUA-FRZ-SY;Guararapes;Fresno Açores ;15;510;70;640
+GUA-CAR-RI;Guararapes;Carvalho Capri ;15;535;70;665
+GUA-MET-ME;Guararapes;Metal Champagne ;15;490;70;620
+GUA-AZU-AR;Guararapes;Azul Marinho ;15;490;70;620
+GUA-AME-AR;Guararapes;Ametista ;15;535;70;665
+FUN-GEN;TODOS;TODOS;6;350;70;480
